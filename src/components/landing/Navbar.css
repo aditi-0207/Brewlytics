@@ -37,20 +37,20 @@
   letter-spacing: -0.03em;
 }
 
-.logo-mark {
+.cup-logo-mark {
   width: 34px;
   height: 34px;
-
   display: grid;
   place-items: center;
-
   border-radius: 50%;
-
   background: #241813;
-  color: #fffdf9;
+  color: #f8f4ed;
+  flex: 0 0 auto;
+}
 
-  font-family: 'Playfair Display', serif;
-  font-size: 1.1rem;
+.cup-logo-mark svg {
+  width: 27px;
+  height: 27px;
 }
 
 .navbar-links {

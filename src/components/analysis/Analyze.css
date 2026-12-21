@@ -42,20 +42,20 @@
   cursor: pointer;
 }
 
-.logo-mark {
+.cup-logo-mark {
   width: 38px;
   height: 38px;
-
   display: grid;
   place-items: center;
-
   border-radius: 50%;
-
   background: #30251f;
-  color: #fffaf4;
+  color: #f8f4ed;
+  flex: 0 0 auto;
+}
 
-  font-family: 'Playfair Display', serif;
-  font-size: 1.2rem;
+.cup-logo-mark svg {
+  width: 30px;
+  height: 30px;
 }
 
 .step-counter {
@@ -143,6 +143,18 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: relative;
+}
+
+.analysis-submit-error {
+  position: absolute;
+  right: 0;
+  bottom: 4px;
+  max-width: 58%;
+  margin: 0;
+  color: #9f3e35;
+  font-size: 0.75rem;
+  text-align: right;
 }
 
 .back-button,
@@ -239,6 +251,13 @@
     margin-top: 25px;
 
     padding-bottom: 25px;
+  }
+
+  .analysis-submit-error {
+    right: auto;
+    bottom: 0;
+    max-width: none;
+    text-align: left;
   }
 
 }

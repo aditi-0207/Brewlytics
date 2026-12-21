@@ -7,9 +7,9 @@ import Navbar from '../components/landing/Navbar'
 const cafeInputs = [
   {
     number: '01',
-    title: 'Location',
-    description: 'Where you want to brew.',
-    className: 'input-card-location',
+    title: 'Rent',
+    description: 'Your monthly café space cost.',
+    className: 'input-card-rent',
   },
   {
     number: '02',
@@ -43,9 +43,9 @@ const cafeInputs = [
   },
   {
     number: '07',
-    title: 'Market',
-    description: 'Demand & competition.',
-    className: 'input-card-market',
+    title: 'Sales forecast',
+    description: 'Expected customers, order value & delivery share.',
+    className: 'input-card-sales',
   },
 ]
 
@@ -72,12 +72,12 @@ const resultCards = [
     className: 'result-breakeven',
   },
   {
-    label: 'COMPETITION',
-    value: 'Moderate',
-    className: 'result-competition',
+    label: 'CAPACITY CHECK',
+    value: 'Seats & hours',
+    className: 'result-capacity',
   },
   {
-    label: 'VIABILITY',
+    label: 'ILLUSTRATIVE SCORE',
     value: '82 / 100',
     className: 'result-score',
   },
@@ -87,9 +87,9 @@ const resultCards = [
 const steps = [
   {
     number: '01',
-    title: 'Tell us about your café',
+    title: 'Enter your café assumptions',
     description:
-      'Start with the idea you have in your head — where it will be, what kind of café you want to build and how you expect it to operate.',
+      'Enter the operating and financial estimates for the café you want to build.',
   },
   {
     number: '02',
@@ -99,15 +99,15 @@ const steps = [
   },
   {
     number: '03',
-    title: 'Bring in the market',
+    title: 'Estimate sales and capacity',
     description:
-      'Location-level information helps us estimate rent, demand and competitive pressure.',
+      'Your expected customers, delivery share, seating, hours and customer turns shape the sales and capacity estimates.',
   },
   {
     number: '04',
     title: 'Get the numbers',
     description:
-      'Brewlytics combines your inputs and the underlying data to estimate revenue, costs, profit and break-even.',
+      'Brewlytics combines your inputs to estimate revenue, costs, profit and break-even.',
   },
 ]
 
@@ -207,8 +207,8 @@ function About() {
 
           <p>
             Opening a café involves dozens of decisions —
-            location, rent, staffing, pricing, equipment,
-            competition and daily operating costs.
+            rent, staffing, pricing, setup investment,
+            sales assumptions and daily operating costs.
           </p>
 
           <p>
@@ -457,7 +457,7 @@ function About() {
           <div>
 
             <span className="viability-label">
-              CAFÉ VIABILITY SCORE
+              ILLUSTRATIVE CAFÉ SCORE
             </span>
 
             <strong>
@@ -505,8 +505,8 @@ function About() {
 
         <p>
           Brewlytics is designed around transparent estimates.
-          Your café inputs are combined with location and market
-          indicators to create a realistic business projection.
+          Your café inputs are combined to estimate the financial
+          outlook and check whether projected customer volume fits capacity.
         </p>
 
         <div className="methodology-points">
@@ -523,11 +523,11 @@ function About() {
 
           <div>
             <strong>
-              Market data
+              Planning assumptions
             </strong>
 
             <span>
-              Location, rent, demand and competition indicators.
+              Customer forecasts, delivery share and capacity assumptions.
             </span>
           </div>
 

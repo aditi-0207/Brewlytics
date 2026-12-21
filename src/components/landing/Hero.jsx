@@ -21,8 +21,8 @@ function Hero() {
 
         <p className="hero-description">
           Build your café on paper before you build it in real life.
-          Analyze your rent, staff, menu, equipment, location,
-          competition and operating costs — all in one place.
+          Estimate revenue, staffing, rent, delivery, setup investment,
+          and operating costs — all in one place.
         </p>
 
         <div className="hero-actions">
@@ -48,7 +48,7 @@ function Hero() {
         <div className="visual-card main-card">
 
           <div className="card-header">
-            <span>CAFÉ VIABILITY</span>
+            <span>ILLUSTRATIVE CAFÉ SCORE</span>
             <span className="status-dot"></span>
           </div>
 
@@ -68,8 +68,8 @@ function Hero() {
           <div className="mini-stats">
 
             <div>
-              <span>Profit Probability</span>
-              <strong>82%</strong>
+              <span>Indicative score</span>
+              <strong>82 / 100</strong>
             </div>
 
             <div>
@@ -93,9 +93,9 @@ function Hero() {
         </div>
 
         <div className="floating-card growth-card">
-          <span>MARKET</span>
-          <strong>Healthy</strong>
-          <small>Medium competition</small>
+          <span>CAPACITY</span>
+          <strong>Estimated</strong>
+          <small>from seats, hours & turns</small>
         </div>
 
       </div>

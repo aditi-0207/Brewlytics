@@ -355,7 +355,7 @@
 
 /* SCATTERED POSITIONS */
 
-.input-card-location {
+.input-card-rent {
   top: 20px;
   left: 8%;
 
@@ -397,7 +397,7 @@
   transform: rotate(4deg);
 }
 
-.input-card-market {
+.input-card-sales {
   top: 265px;
   right: 18%;
 
@@ -598,7 +598,7 @@
   transform: rotate(3deg);
 }
 
-.result-competition {
+.result-capacity {
   top: 220px;
   left: 43%;
 
@@ -862,7 +862,7 @@
     width: 190px;
   }
 
-  .input-card-location {
+  .input-card-rent {
     left: 3%;
   }
 
@@ -887,7 +887,7 @@
     right: 3%;
   }
 
-  .input-card-market {
+  .input-card-sales {
     left: 28%;
     right: auto;
   }
@@ -909,7 +909,7 @@
     left: 8%;
   }
 
-  .result-competition {
+  .result-capacity {
     left: 42%;
   }
 
@@ -970,7 +970,7 @@
     width: 175px;
   }
 
-  .input-card-location {
+  .input-card-rent {
     top: 30px;
     left: 2%;
   }
@@ -1003,7 +1003,7 @@
     right: 2%;
   }
 
-  .input-card-market {
+  .input-card-sales {
     top: 765px;
     left: 20%;
   }
@@ -1030,7 +1030,7 @@
     left: auto;
   }
 
-  .result-competition {
+  .result-capacity {
     top: 490px;
     left: 3%;
   }

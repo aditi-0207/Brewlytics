@@ -75,6 +75,7 @@
 }
 
 
+
 /* =========================
    GENERAL CONTENT
 ========================= */
@@ -206,7 +207,7 @@
 
 /* Individual card positions */
 
-.card-location {
+.card-delivery {
   top: 20px;
   left: 50px;
 

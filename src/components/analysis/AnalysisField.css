@@ -1,53 +1,27 @@
-/* =========================
-   FIELD CARD
-========================= */
-
 .analysis-field {
   width: 100%;
-
-  overflow: hidden;
-
+  overflow: visible;
   border: 1px solid #e2d7cc;
   border-radius: 18px;
-
   background: rgba(255, 255, 255, 0.68);
-
-  box-shadow:
-    0 8px 30px rgba(65, 47, 35, 0.035);
-
-  transition:
-    border-color 0.25s ease,
-    background 0.25s ease,
-    box-shadow 0.25s ease;
+  box-shadow: 0 8px 30px rgba(65, 47, 35, 0.035);
+  transition: border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
 }
 
-.analysis-field:hover {
-  border-color: #cfb39a;
-}
+.analysis-field:hover { border-color: #cfb39a; }
 
 .analysis-field.is-open {
   border-color: #bd8a5f;
-
   background: rgba(255, 255, 255, 0.92);
-
-  box-shadow:
-    0 15px 40px rgba(65, 47, 35, 0.08);
+  box-shadow: 0 15px 40px rgba(65, 47, 35, 0.08);
 }
-
-
-/* =========================
-   HEADER
-========================= */
 
 .analysis-field-header {
   min-height: 76px;
-
   padding: 22px 28px 22px 50px;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
-
   cursor: pointer;
 }
 
@@ -55,347 +29,174 @@
   display: flex;
   align-items: center;
   gap: 16px;
-
   min-width: 0;
 }
 
 .analysis-field-number {
   flex-shrink: 0;
-
   color: #bd8a5f;
-
   font-size: 0.62rem;
   font-weight: 700;
-
   letter-spacing: 0.1em;
 }
 
 .analysis-field-title h2 {
   margin: 0;
-
   color: #76482f;
-
   font-family: 'DM Sans', sans-serif;
-
-  font-size: 1.4rem;
+  font-size: 1.25rem;
   font-weight: 600;
-
-  line-height: 1.1;
+  line-height: 1.2;
 }
 
+.analysis-field-help,
+.analysis-field-toggle {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  cursor: pointer;
+}
 
-/* =========================
-   PLUS / MINUS TOGGLE
-========================= */
+.analysis-field-help {
+  width: 20px;
+  height: 20px;
+  margin-left: auto;
+  margin-right: 14px;
+  border: 1px solid #bd8a5f;
+  border-radius: 50%;
+  background: transparent;
+  color: #9a6743;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.analysis-field-help:hover,
+.analysis-field-help[aria-expanded='true'] {
+  background: #bd8a5f;
+  color: #fffaf4;
+}
 
 .analysis-field-toggle {
   width: 24px;
   height: 24px;
-
-  flex-shrink: 0;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  margin-left: auto;
-  padding: 0;
-
-  border: none;
+  margin-left: 0;
+  border: 0;
   background: transparent;
-
   color: #a8754e;
-
   font-family: 'DM Sans', sans-serif;
   font-size: 1rem;
-  font-weight: 500;
-
-  line-height: 1;
-
-  cursor: pointer;
-
-  transition: color 0.2s ease;
 }
 
-.analysis-field-toggle:hover {
-  color: #7f563b;
+.analysis-field-toggle:hover { color: #7f563b; }
+
+.analysis-field-help-popover {
+  margin: -6px 60px 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #f1e2d3;
+  color: #684a36;
+  font-size: 0.76rem;
+  line-height: 1.5;
 }
-
-
-/* =========================
-   EXPANDED CONTENT
-========================= */
 
 .analysis-field-content {
   padding: 0 28px 25px 60px;
-
-  overflow: hidden;
+  overflow: visible;
 }
 
 .analysis-field-description {
   margin: 0 0 14px;
-
   color: #756b64;
-
   font-size: 0.82rem;
   line-height: 1.55;
 }
 
-
-/* =========================
-   INPUT
-========================= */
-
-.analysis-field-input-wrapper {
-  position: relative;
-
-  width: 100%;
-}
+.analysis-field-input-wrapper { position: relative; width: 100%; }
 
 .analysis-field-input {
   width: 100%;
   height: 48px;
-
   padding: 12px 16px;
-
   border: 1px solid #d8c9ba;
   border-radius: 16px;
-
   outline: none;
-
   background: #fffdf9;
   color: #30251f;
-
   font-family: 'DM Sans', sans-serif;
   font-size: 0.9rem;
-
-  transition:
-    border-color 0.2s ease,
-    box-shadow 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.analysis-field-input::placeholder {
-  color: #b7aca3;
-}
+.analysis-field-input::placeholder { color: #b7aca3; }
 
 .analysis-field-input:focus {
   border-color: #bd8a5f;
-
-  box-shadow:
-    0 0 0 3px rgba(189, 138, 95, 0.10);
+  box-shadow: 0 0 0 3px rgba(189, 138, 95, 0.1);
 }
 
-
-/* =========================
-   CURRENCY
-========================= */
+.analysis-field-input[aria-invalid='true'] { border-color: #a33d32; }
+.analysis-field-input:disabled { cursor: not-allowed; background: #f0e9e1; color: #a89d94; }
 
 .analysis-field-prefix {
   position: absolute;
-
-  left: 16px;
   top: 50%;
-
+  left: 16px;
   transform: translateY(-50%);
-
   color: #756b64;
-
   font-size: 0.9rem;
   font-weight: 600;
-
   pointer-events: none;
 }
 
-.analysis-field-input.has-prefix {
-  padding-left: 38px;
-}
-
-
-/* =========================
-   UNITS
-========================= */
+.analysis-field-input.has-prefix { padding-left: 38px; }
 
 .analysis-field-unit {
   position: absolute;
-
-  right: 16px;
   top: 50%;
-
+  right: 16px;
   transform: translateY(-50%);
-
   color: #9a8879;
-
   font-size: 0.75rem;
   font-weight: 600;
-
   pointer-events: none;
 }
 
-.analysis-field-input.has-unit {
-  padding-right: 90px;
-}
+.analysis-field-input.has-unit { padding-right: 110px; }
 
-
-/* =========================
-   COMPETITORS
-========================= */
-
-.competitor-input {
-  width: 100%;
-}
-
-.competitor-selected {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-
-  margin-bottom: 16px;
-}
-
-.competitor-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-
-  padding: 8px 12px;
-
-  border: 1px solid #d8c9ba;
-  border-radius: 999px;
-
-  background: #f5ede4;
-  color: #5f4838;
-
-  font-family: 'DM Sans', sans-serif;
+.analysis-field-error {
+  margin: 9px 0 0;
+  color: #a33d32;
   font-size: 0.78rem;
-  font-weight: 600;
-
-  cursor: pointer;
+  line-height: 1.45;
 }
-
-.competitor-chip span {
-  color: #a8754e;
-  font-size: 0.9rem;
-}
-
-.competitor-suggestions {
-  margin-bottom: 16px;
-}
-
-.competitor-suggestions p {
-  margin: 0 0 10px;
-
-  color: #9a8879;
-
-  font-size: 0.68rem;
-  font-weight: 700;
-
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.competitor-options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.competitor-option {
-  padding: 9px 13px;
-
-  border: 1px solid #ded1c4;
-  border-radius: 999px;
-
-  background: #fffdf9;
-  color: #6f5b4d;
-
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.78rem;
-
-  cursor: pointer;
-
-  transition:
-    background 0.2s ease,
-    border-color 0.2s ease,
-    color 0.2s ease;
-}
-
-.competitor-option:hover {
-  border-color: #bd8a5f;
-  color: #8a603f;
-}
-
-.competitor-option.selected {
-  border-color: #bd8a5f;
-
-  background: #f1e2d3;
-  color: #6e4b32;
-}
-
-.competitor-option span {
-  margin-left: 6px;
-}
-
-
-/* =========================
-   TIME RANGE
-========================= */
 
 .analysis-time-range {
   display: grid;
-
-  grid-template-columns:
-    repeat(2, minmax(0, 1fr));
-
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 
-.analysis-time-range > div {
-  display: flex;
-  flex-direction: column;
-
-  gap: 7px;
-}
+.analysis-time-range > div { display: flex; flex-direction: column; gap: 7px; }
 
 .analysis-time-range label {
   color: #9a8879;
-
   font-size: 0.68rem;
   font-weight: 700;
-
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
-
-/* =========================
-   MOBILE
-========================= */
-
 @media (max-width: 700px) {
-
-  .analysis-field-header {
-    min-height: 68px;
-
-    padding: 18px 18px 18px 28px;
-  }
-
-  .analysis-field-title {
-    gap: 12px;
-  }
-
-  .analysis-field-title h2 {
-    font-size: 1.5rem;
-  }
-
-  .analysis-field-content {
-    padding: 0 18px 22px 28px;
-  }
+  .analysis-field-header { min-height: 68px; padding: 18px 18px 18px 28px; }
+  .analysis-field-title { gap: 12px; }
+  .analysis-field-title h2 { font-size: 1.1rem; }
+  .analysis-field-content { padding: 0 18px 22px 28px; }
+  .analysis-field-help-popover { margin: -4px 28px 14px; }
 }
 
-
-@media (max-width: 600px) {
-
-  .analysis-time-range {
-    grid-template-columns: 1fr;
-  }
+@media (max-width: 480px) {
+  .analysis-time-range { grid-template-columns: 1fr; }
+  .analysis-field-input.has-unit { padding-right: 96px; }
 }

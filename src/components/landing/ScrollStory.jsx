@@ -28,18 +28,18 @@ function ScrollStory() {
 
             <p className="story-description">
               Tell Brewlytics everything about the café
-              you're planning — from location and rent
-              to staff, tables, menu and operating hours.
+              you're planning — from rent and setup investment
+              to staff, menu, sales, seating and operating hours.
             </p>
 
           </div>
 
           <div className="input-cards">
 
-            <div className="input-card card-location">
-              <span>LOCATION</span>
-              <strong>Indiranagar</strong>
-              <small>Bengaluru</small>
+            <div className="input-card card-delivery">
+              <span>DELIVERY SHARE</span>
+              <strong>20%</strong>
+              <small>of projected sales</small>
             </div>
 
             <div className="input-card card-rent">
@@ -97,8 +97,8 @@ function ScrollStory() {
             </h2>
 
             <p className="story-description">
-              Your café data becomes a complete financial
-              picture — revenue, costs, competition,
+              Your café inputs become a financial estimate
+              covering revenue, costs, capacity,
               break-even and profitability.
             </p>
 
@@ -127,8 +127,8 @@ function ScrollStory() {
               </div>
 
               <div className="analysis-card">
-                <span>COMPETITION</span>
-                <strong>Moderate</strong>
+                <span>DAILY CAPACITY</span>
+                <strong>200 visits</strong>
               </div>
 
               <div className="analysis-card">
@@ -168,7 +168,7 @@ function ScrollStory() {
             </h2>
 
             <p className="verdict-message">
-              Turn your café plan into a data-backed decision.
+              Turn your café plan into a clearer financial estimate.
             </p>
 
             <button 
@@ -187,7 +187,7 @@ function ScrollStory() {
           <div className="verdict-card">
 
             <div className="verdict-header">
-              <span>CAFÉ VIABILITY SCORE</span>
+              <span>ILLUSTRATIVE CAFÉ SCORE</span>
               <span className="verdict-dot"></span>
             </div>
 
@@ -207,8 +207,8 @@ function ScrollStory() {
             <div className="verdict-stats">
 
               <div>
-                <span>Profit Probability</span>
-                <strong>82%</strong>
+                <span>Score basis</span>
+                <strong>Margin + rent + capacity</strong>
               </div>
 
               <div>
@@ -222,8 +222,8 @@ function ScrollStory() {
               </div>
 
               <div>
-                <span>Competition</span>
-                <strong>Moderate</strong>
+                <span>Capacity</span>
+                <strong>Estimated from seating</strong>
               </div>
 
             </div>

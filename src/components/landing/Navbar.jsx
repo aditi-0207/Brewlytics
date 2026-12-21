@@ -30,7 +30,15 @@ function Navbar() {
   return (
     <nav className="navbar">
       <a href="/" className="navbar-logo">
-        <span className="logo-mark">B</span>
+        <span className="cup-logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <g stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M7 11h15v9a5 5 0 0 1-5 5h-5a5 5 0 0 1-5-5v-9Z" fill="#f8f4ed" />
+              <path d="M22 14h2a3.5 3.5 0 0 1 0 7h-2M5 27h20" />
+              <path d="M11 8c-2-2 2-3 0-5M16 8c-2-2 2-3 0-5" stroke="#bd8a5f" />
+            </g>
+          </svg>
+        </span>
         <span>Brewlytics</span>
       </a>
 

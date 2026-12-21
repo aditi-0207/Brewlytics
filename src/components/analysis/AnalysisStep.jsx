@@ -5,6 +5,12 @@ function AnalysisStep({
   step,
   data,
   onChange,
+  errors = {},
+  autoOpenFieldId,
+  focusFieldId,
+  onFocusHandled,
+  onManualToggle,
+  onEnterField,
 }) {
   return (
     <section className="analysis-step">
@@ -29,11 +35,17 @@ function AnalysisStep({
       {step.fields.length > 0 && (
         <div className="analysis-step-fields">
 
-          {step.fields.map((field) => (
+          {step.fields.map((field, index) => (
             <AnalysisField
               key={field.id}
               field={field}
               value={data[field.id]}
+              error={errors[field.id]}
+              autoOpen={autoOpenFieldId === field.id}
+              focusOnOpen={focusFieldId === field.id}
+              onFocusHandled={onFocusHandled}
+              onManualToggle={onManualToggle}
+              onEnter={() => onEnterField(index)}
               onChange={(value) =>
                 onChange(field.id, value)
               }
